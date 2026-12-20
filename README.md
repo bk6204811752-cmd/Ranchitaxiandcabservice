@@ -1,6 +1,6 @@
 # 🚖 Ranchi Taxi And Cab Service - Official Website Source
 
-[![Cloudflare Pages](https://img.shields.io/badge/Deployed%20with-Cloudflare%20Pages-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)](https://www.ranchitaxiandcabservice.com)
+[![Vercel](https://img.shields.io/badge/Deployed%20with-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://www.ranchitaxiandcabservice.com)
 [![Build Status](https://img.shields.io/badge/Build-Passing-brightgreen?style=for-the-badge)](https://www.ranchitaxiandcabservice.com)
 [![CPU Usage](https://img.shields.io/badge/CPU%20Usage-0%25%20Edge%20CDN-blue?style=for-the-badge)](https://www.ranchitaxiandcabservice.com)
 [![SEO Score](https://img.shields.io/badge/SEO-100%2F100-success?style=for-the-badge)](https://www.ranchitaxiandcabservice.com)
@@ -27,13 +27,13 @@ Welcome to the official source code repository for **[Ranchi Taxi And Cab Servic
 | Outstation Route | Direct Link | Base Fare | Key Highlights |
 | :--- | :--- | :--- | :--- |
 | **Ranchi to Jamshedpur** | 🚘 [Ranchi to Jamshedpur Taxi](https://www.ranchitaxiandcabservice.com/ranchi-to-jamshedpur-taxi) | ₹1,800 | 135 km via NH-33 (Tata Nagar drop) |
-| **Ranchi to Dhanbad** | 🚘 [Ranchi to Dhanbad Cab](https://www.ranchitaxiandcabservice.com/ranchi-to-dhanbad-taxi) | ₹2,500 | 185 km via NH-32 (Coal Capital drop) |
+| **Ranchi Airport to Dhanbad** | 🚘 [Ranchi Airport to Dhanbad Cab](https://www.ranchitaxiandcabservice.com/ranchi-to-dhanbad-taxi) | ₹3,200 | 185 km via NH-32 (Airport & City drop) |
 | **Ranchi to Bokaro** | 🚘 [Ranchi to Bokaro Taxi](https://www.ranchitaxiandcabservice.com/ranchi-to-bokaro-taxi) | ₹1,800 | 120 km via Ramgarh |
 | **Ranchi to Deoghar** | 🚘 [Ranchi to Deoghar Taxi](https://www.ranchitaxiandcabservice.com/ranchi-to-deoghar-taxi) | ₹6,000 | 250 km (Baidyanath Dham Pilgrimage) |
 | **Ranchi to Hazaribagh** | 🚘 [Ranchi to Hazaribagh Taxi](https://www.ranchitaxiandcabservice.com/ranchi-to-hazaribagh-taxi) | ₹1,800 | 100 km via NH-33 |
-| **Ranchi to Giridih** | 🚘 [Ranchi to Giridih Taxi](https://www.ranchitaxiandcabservice.com/ranchi-to-giridih-taxi) | ₹3,500 | 160 km (Parasnath Hill / Shikharji) |
-| **Ranchi to Patna** | 🚘 [Ranchi to Patna Taxi](https://www.ranchitaxiandcabservice.com/ranchi-to-patna-taxi) | ₹7,000 | 410 km via NH-19 (Bihar Capital) |
-| **Ranchi to Kolkata** | 🚘 [Ranchi to Kolkata Taxi](https://www.ranchitaxiandcabservice.com/ranchi-to-kolkata-taxi) | ₹7,000 | 440 km via NH-49 (City of Joy) |
+| **Ranchi to Giridih** | 🚘 [Ranchi to Giridih Taxi](https://www.ranchitaxiandcabservice.com/ranchi-to-giridih-taxi) | ₹4,000 | 210 km (Parasnath Hill / Shikharji) |
+| **Ranchi to Patna** | 🚘 [Ranchi to Patna Taxi](https://www.ranchitaxiandcabservice.com/ranchi-to-patna-taxi) | ₹5,500 | 410 km via NH-19 (Bihar Capital) |
+| **Ranchi to Kolkata** | 🚘 [Ranchi to Kolkata Taxi](https://www.ranchitaxiandcabservice.com/ranchi-to-kolkata-taxi) | ₹7,000 | 400 km (City of Joy) |
 | **Kolkata to Ranchi** | 🚘 [Kolkata to Ranchi Taxi](https://www.ranchitaxiandcabservice.com/kolkata-to-ranchi-taxi) | ₹7,000 | Reverse of the Ranchi–Kolkata route |
 | **Kolkata to Jamshedpur** | 🚘 [Kolkata to Jamshedpur Taxi](https://www.ranchitaxiandcabservice.com/kolkata-to-jamshedpur-taxi) | ₹2,999 | 290 km via NH-49 (Tata Nagar drop) |
 
@@ -50,7 +50,7 @@ Welcome to the official source code repository for **[Ranchi Taxi And Cab Servic
 
 ## 🛠️ Technical Architecture & Features
 
-- **Hosting Platform**: [Cloudflare Pages](https://pages.cloudflare.com/) (Edge CDN Delivery).
+- **Hosting Platform**: [Vercel](https://vercel.com/) (Edge CDN Delivery, clean URLs, host redirects).
 - **CPU Efficiency**: **0% Server CPU Usage (0ms Compute)** via direct static CDN edge serving.
 - **Performance**: 100/100 Google Lighthouse Speed Score, WebP image compression, CSS minification.
 - **SEO Optimization**:

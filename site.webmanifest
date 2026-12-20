@@ -1,0 +1,22 @@
+{
+  "name": "Ranchi Taxi And Cab Service",
+  "short_name": "Ranchi Taxi",
+  "description": "24/7 taxi service in Ranchi, Birsa Munda Airport (IXR) transfers, one-way, round-trip, and outstation cabs across Jharkhand, Bihar & West Bengal.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0A1628",
+  "theme_color": "#0A1628",
+  "lang": "en-IN",
+  "icons": [
+    {
+      "src": "/favicon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

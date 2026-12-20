@@ -1,0 +1,65 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "X-Frame-Options", "value": "DENY" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+        { "key": "Permissions-Policy", "value": "geolocation=(), camera=(), microphone=()" }
+      ]
+    },
+    {
+      "source": "/(404|404.html)",
+      "headers": [
+        { "key": "X-Robots-Tag", "value": "noindex, nofollow" }
+      ]
+    },
+    {
+      "source": "/(llms\\.txt|llms-full\\.txt)",
+      "headers": [
+        { "key": "Content-Type", "value": "text/plain; charset=utf-8" },
+        { "key": "Cache-Control", "value": "public, max-age=3600, s-maxage=86400" }
+      ]
+    },
+    {
+      "source": "/site\\.webmanifest",
+      "headers": [
+        { "key": "Content-Type", "value": "application/manifest+json; charset=utf-8" },
+        { "key": "Cache-Control", "value": "public, max-age=86400" }
+      ]
+    },
+    {
+      "source": "/images/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+      ]
+    },
+    {
+      "source": "/(.*)\\.(ico|png|webp|svg|jpg|jpeg)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [
+        { "type": "host", "value": "ranchitaxiandcabservice.com" }
+      ],
+      "destination": "https://www.ranchitaxiandcabservice.com/$1",
+      "permanent": true
+    },
+    { "source": "/ranchi-city", "destination": "/", "permanent": true },
+    { "source": "/ranchi-city.html", "destination": "/", "permanent": true },
+    { "source": "/ranchi-to-ramgarh-taxi", "destination": "/outstation-taxi", "permanent": true },
+    { "source": "/ranchi-to-ramgarh-taxi.html", "destination": "/outstation-taxi", "permanent": true },
+    { "source": "/ranchi-to-netarhat-taxi", "destination": "/outstation-taxi", "permanent": true },
+    { "source": "/ranchi-to-netarhat-taxi.html", "destination": "/outstation-taxi", "permanent": true }
+  ]
+}

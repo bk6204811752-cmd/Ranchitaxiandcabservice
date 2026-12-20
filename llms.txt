@@ -1,0 +1,42 @@
+# Ranchi Taxi And Cab Service
+
+> 24/7 trusted taxi and cab service based at Birsa Munda Airport (IXR), Ranchi, Jharkhand, serving since 2014. Fixed fares, police-verified drivers, AC vehicles, flight tracking, no advance payment required for standard bookings, and GST invoices for corporate travellers.
+
+## Key Business Facts
+- **Official Name:** Ranchi Taxi And Cab Service
+- **Website:** https://www.ranchitaxiandcabservice.com/
+- **Phone / Booking:** +91 90061 23451
+- **WhatsApp:** https://wa.me/919006123451
+- **Email:** ranchitaxicab01@gmail.com
+- **Address:** Birsa Munda Airport, Khokambatoli, Hinoo, Ranchi, Jharkhand 834002, India
+- **Geo Coordinates:** 23.3441, 85.3096
+- **Operating Hours:** 24 hours a day, 7 days a week (including Sundays & holidays)
+- **Established:** 2014
+- **Payment Accepted:** Cash, UPI (Google Pay, PhonePe, Paytm), Card, Corporate Monthly Billing (GST invoice on request)
+
+## Core Services
+- [Home & Cab Booking](https://www.ranchitaxiandcabservice.com/): 24/7 local, airport, and outstation taxi booking in Ranchi
+- [Birsa Munda Airport Taxi (IXR)](https://www.ranchitaxiandcabservice.com/airport-taxi): Terminal pickup/drop from ₹400 with live flight tracking and meet & greet
+- [One Way Taxi](https://www.ranchitaxiandcabservice.com/one-way-taxi): Fixed-fare intercity one-way drop with no return charges
+- [Round Trip Taxi](https://www.ranchitaxiandcabservice.com/round-trip-taxi): Multi-day outstation round trips with same cab & waiting driver
+- [Outstation Taxi](https://www.ranchitaxiandcabservice.com/outstation-taxi): Long-distance intercity cab rentals across Jharkhand, Bihar & West Bengal
+- [Wedding Car Rental](https://www.ranchitaxiandcabservice.com/wedding-car): Decorated luxury Innova Crysta (from ₹6,000/day), sedans, and Tempo Travellers for baraat
+- [Ranchi Sightseeing Tour](https://www.ranchitaxiandcabservice.com/ranchi-sightseeing): Full-day city tour from ₹2,200 (Rock Garden, Tagore Hill, Birsa Zoo, Ranchi Lake, Jagannath Temple)
+- [Netarhat Sightseeing Tour](https://www.ranchitaxiandcabservice.com/netarhat-sightseeing): 2-day tour from ₹6,600 (Magnolia Point, Koel View, Ghaghri Falls, Betla National Park)
+
+## Popular Fixed-Fare Routes
+- [Ranchi to Hazaribagh Taxi](https://www.ranchitaxiandcabservice.com/ranchi-to-hazaribagh-taxi): ₹1,800 (approx. 100 km, ~2 hrs)
+- [Ranchi to Bokaro Taxi](https://www.ranchitaxiandcabservice.com/ranchi-to-bokaro-taxi): ₹1,800 (approx. 120 km, ~2 hrs)
+- [Ranchi to Jamshedpur Taxi](https://www.ranchitaxiandcabservice.com/ranchi-to-jamshedpur-taxi): ₹1,800 (approx. 135 km, ~2.5–3 hrs)
+- [Ranchi to Dhanbad Taxi](https://www.ranchitaxiandcabservice.com/ranchi-to-dhanbad-taxi): ₹3,200 (approx. 185 km, ~3–4 hrs)
+- [Ranchi to Giridih Taxi](https://www.ranchitaxiandcabservice.com/ranchi-to-giridih-taxi): ₹4,000 (approx. 210 km, ~4.5 hrs, Parasnath/Shikharji)
+- [Ranchi to Deoghar Taxi](https://www.ranchitaxiandcabservice.com/ranchi-to-deoghar-taxi): ₹6,000 (approx. 250 km, ~4.5–5 hrs, Baidyanath Dham)
+- [Ranchi to Patna Taxi](https://www.ranchitaxiandcabservice.com/ranchi-to-patna-taxi): ₹5,500 (approx. 410 km via NH-19)
+- [Ranchi to Kolkata Taxi](https://www.ranchitaxiandcabservice.com/ranchi-to-kolkata-taxi): ₹7,000 (approx. 400 km, ~8 hrs)
+- [Kolkata to Ranchi Taxi](https://www.ranchitaxiandcabservice.com/kolkata-to-ranchi-taxi): ₹7,000 (doorstep pickup Kolkata/Howrah to Ranchi & IXR)
+- [Kolkata to Jamshedpur Taxi](https://www.ranchitaxiandcabservice.com/kolkata-to-jamshedpur-taxi): ₹2,999 (approx. 290 km, ~5–6 hrs)
+
+## Company Information
+- [About Us](https://www.ranchitaxiandcabservice.com/about): History since 2014, verified fleet, safety & GST billing details
+- [Contact Us](https://www.ranchitaxiandcabservice.com/contact): 24/7 Hinoo / Birsa Munda Airport office details and enquiry page
+- [Full AI Context](https://www.ranchitaxiandcabservice.com/llms-full.txt): Extended route details, fleet specs, and FAQs

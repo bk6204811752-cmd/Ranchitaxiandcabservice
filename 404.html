@@ -12,12 +12,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Page Not Found | 9006123451 | Ranchi Taxi And Cab Service</title>
   <meta name="description" content="Page not found. Visit Ranchi Taxi And Cab Service homepage for taxi booking in Ranchi.">
-  <meta name="robots" content="noindex, follow">
+  <meta name="robots" content="noindex, nofollow">
   <link rel="canonical" href="https://www.ranchitaxiandcabservice.com/">
-    <!-- Google Fonts Preconnect -->
+      <!-- Google Fonts Non-blocking -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700;800;900&display=swap">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" media="print" onload="this.media='all'">
+  <noscript>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@700&display=swap">
+  </noscript>
   <link rel="stylesheet" href="css/style.css?v=3">
   <style>
     .error-page { min-height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; padding: 2rem; }
@@ -31,8 +35,8 @@
 <header class="site-header scrolled" id="site-header">
   <div class="container">
     <nav class="nav-inner">
-      <a href="index.html" class="nav-logo"><div class="nav-logo-icon"><img src="images/logo.webp" alt="Ranchi Taxi And Cab Service Logo" class="nav-logo-img" width="48" height="48" loading="eager"></div><div class="nav-logo-text"><div class="brand-name">Ranchi Taxi</div><div class="brand-sub">& Cab Service</div></div></a>
-      <a href="index.html" class="btn btn-primary">🏠 Back to Home</a>
+      <a href="/" class="nav-logo"><div class="nav-logo-icon"><img src="images/logo-nav.webp" alt="Ranchi Taxi And Cab Service Logo" class="nav-logo-img" width="48" height="48" fetchpriority="high"></div><div class="nav-logo-text"><div class="brand-name">Ranchi Taxi</div><div class="brand-sub">& Cab Service</div></div></a>
+      <a href="/" class="btn btn-primary">🏠 Back to Home</a>
     </nav>
   </div>
 </header>
@@ -42,14 +46,14 @@
     <h1 class="error-title">Oops! Page Not Found</h1>
     <p class="error-desc">The page you're looking for has moved or doesn't exist. Let us take you back to the right destination — just like we do with every ride!</p>
     <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
-      <a href="index.html" class="btn btn-primary btn-lg">🏠 Go to Homepage</a>
+      <a href="/" class="btn btn-primary btn-lg">🏠 Go to Homepage</a>
       <a href="tel:+919006123451" class="btn btn-outline btn-lg">📞 Book a Cab</a>
     </div>
     <div style="margin-top:2rem;display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
-      <a href="one-way-taxi.html" class="btn btn-ghost">➡️ One Way</a>
-      <a href="airport-taxi.html" class="btn btn-ghost">✈️ Airport</a>
-      <a href="outstation-taxi.html" class="btn btn-ghost">🗺️ Outstation</a>
-      <a href="contact.html" class="btn btn-ghost">📞 Contact</a>
+      <a href="/one-way-taxi" class="btn btn-ghost">➡️ One Way</a>
+      <a href="/airport-taxi" class="btn btn-ghost">✈️ Airport</a>
+      <a href="/outstation-taxi" class="btn btn-ghost">🗺️ Outstation</a>
+      <a href="/contact" class="btn btn-ghost">📞 Contact</a>
     </div>
   </div>
 </main>

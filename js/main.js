@@ -10,11 +10,16 @@
   /* ── Navbar Scroll Behaviour ─────────────────────────── */
   const header = document.querySelector('.site-header');
   if (header) {
-    const onScroll = () => {
-      header.classList.toggle('scrolled', window.scrollY > 60);
-    };
-    window.addEventListener('scroll', onScroll, { passive: true });
-    onScroll();
+    let ticking = false;
+    window.addEventListener('scroll', () => {
+      if (!ticking) {
+        window.requestAnimationFrame(() => {
+          header.classList.toggle('scrolled', window.scrollY > 60);
+          ticking = false;
+        });
+        ticking = true;
+      }
+    }, { passive: true });
   }
 
   /* ── Mobile Nav ──────────────────────────────────────── */
@@ -327,11 +332,11 @@
       notifyIndex = (notifyIndex + 1) % bookingNotifications.length;
     }
 
-    // Trigger first notification 1.2s after load
+    // Trigger first notification 6.5s after load to prevent LCP interference
     setTimeout(() => {
       showNotification();
-      loopTimer = setInterval(showNotification, 11000);
-    }, 1200);
+      loopTimer = setInterval(showNotification, 12000);
+    }, 6500);
   }
 
   // Ensure execution regardless of DOM load state

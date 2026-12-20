@@ -1,14 +1,42 @@
 # robots.txt - Ranchi Taxi And Cab Service
-# Domain: ranchitaxiandcabservice.com
+# Domain: https://www.ranchitaxiandcabservice.com
 
 User-agent: *
 Allow: /
 
+# Search Engines
 User-agent: Googlebot
 Allow: /
 
 User-agent: Googlebot-Image
 Allow: /
 
-# Sitemap location
+User-agent: Bingbot
+Allow: /
+
+# AI Search & Citation Crawlers (GEO / AIO)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Sitemap & LLM Context Files
 Sitemap: https://www.ranchitaxiandcabservice.com/sitemap.xml
+# LLMs: https://www.ranchitaxiandcabservice.com/llms.txt
+# LLMs-Full: https://www.ranchitaxiandcabservice.com/llms-full.txt
