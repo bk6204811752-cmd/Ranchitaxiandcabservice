@@ -17,6 +17,7 @@
 ## Core Services
 - [Home & Cab Booking](https://www.ranchitaxiandcabservice.com/): 24/7 local, airport, and outstation taxi booking in Ranchi
 - [Birsa Munda Airport Taxi (IXR)](https://www.ranchitaxiandcabservice.com/airport-taxi): Terminal pickup/drop from ₹400 with live flight tracking and meet & greet
+- [Innova Cab Service Ranchi](https://www.ranchitaxiandcabservice.com/innova-cab-service-ranchi): 7-seater Toyota Innova Crysta rental from ₹18/km + Toll for IXR airport, corporate & outstation travel
 - [One Way Taxi](https://www.ranchitaxiandcabservice.com/one-way-taxi): Fixed-fare intercity one-way drop with no return charges
 - [Round Trip Taxi](https://www.ranchitaxiandcabservice.com/round-trip-taxi): Multi-day outstation round trips with same cab & waiting driver
 - [Outstation Taxi](https://www.ranchitaxiandcabservice.com/outstation-taxi): Long-distance intercity cab rentals across Jharkhand, Bihar & West Bengal
